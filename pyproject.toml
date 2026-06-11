@@ -1,0 +1,12 @@
+[project]
+name = "gpu-low"
+version = "0.1.0"
+description = "远程 GPU 低负载检测 & Windows 托盘提醒"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "click>=8.1.0",
+    "loguru>=0.7.3",
+    "pillow>=12.1.0",
+    "pystray>=0.19.5",
+]
